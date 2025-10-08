@@ -1,0 +1,202 @@
+[
+  {
+    "kata": "bagus",
+    "skor_polaritas": 0.85
+  },
+  {
+    "kata": "baik",
+    "skor_polaritas": 0.7
+  },
+  {
+    "kata": "suka",
+    "skor_polaritas": 0.9
+  },
+  {
+    "kata": "senang",
+    "skor_polaritas": 0.8
+  },
+  {
+    "kata": "indah",
+    "skor_polaritas": 0.7
+  },
+  {
+    "kata": "cantik",
+    "skor_polaritas": 0.7
+  },
+  {
+    "kata": "nyaman",
+    "skor_polaritas": 0.8
+  },
+  {
+    "kata": "terjangkau",
+    "skor_polaritas": 0.6
+  },
+  {
+    "kata": "murah",
+    "skor_polaritas": 0.6
+  },
+  {
+    "kata": "cepat",
+    "skor_polaritas": 0.5
+  },
+  {
+    "kata": "berkualitas",
+    "skor_polaritas": 0.9
+  },
+  {
+    "kata": "mantap",
+    "skor_polaritas": 0.8
+  },
+  {
+    "kata": "recommended",
+    "skor_polaritas": 0.9
+  },
+  {
+    "kata": "puas",
+    "skor_polaritas": 0.9
+  },
+  {
+    "kata": "sempurna",
+    "skor_polaritas": 1.0
+  },
+  {
+    "kata": "hebat",
+    "skor_polaritas": 0.8
+  },
+  {
+    "kata": "keren",
+    "skor_polaritas": 0.7
+  },
+  {
+    "kata": "menarik",
+    "skor_polaritas": 0.6
+  },
+  {
+    "kata": "ringan",
+    "skor_polaritas": 0.5
+  },
+  {
+    "kata": "awet",
+    "skor_polaritas": 0.7
+  },
+  {
+    "kata": "buruk",
+    "skor_polaritas": -0.8
+  },
+  {
+    "kata": "jelek",
+    "skor_polaritas": -0.7
+  },
+  {
+    "kata": "tidak",
+    "skor_polaritas": -0.3
+  },
+  {
+    "kata": "benci",
+    "skor_polaritas": -0.9
+  },
+  {
+    "kata": "kecewa",
+    "skor_polaritas": -0.8
+  },
+  {
+    "kata": "mahal",
+    "skor_polaritas": -0.6
+  },
+  {
+    "kata": "lama",
+    "skor_polaritas": -0.4
+  },
+  {
+    "kata": "lambat",
+    "skor_polaritas": -0.5
+  },
+  {
+    "kata": "kecil",
+    "skor_polaritas": -0.3
+  },
+  {
+    "kata": "rusak",
+    "skor_polaritas": -0.9
+  },
+  {
+    "kata": "cacat",
+    "skor_polaritas": -0.9
+  },
+  {
+    "kata": "kotor",
+    "skor_polaritas": -0.7
+  },
+  {
+    "kata": "payah",
+    "skor_polaritas": -0.8
+  },
+  {
+    "kata": "mengecewakan",
+    "skor_polaritas": -0.9
+  },
+  {
+    "kata": "terburuk",
+    "skor_polaritas": -1.0
+  },
+  {
+    "kata": "menyesal",
+    "skor_polaritas": -0.8
+  },
+  {
+    "kata": "gagal",
+    "skor_polaritas": -0.7
+  },
+  {
+    "kata": "berat",
+    "skor_polaritas": -0.4
+  },
+  {
+    "kata": "mudah",
+    "skor_polaritas": -0.3
+  },
+  {
+    "kata": "tersedia",
+    "skor_polaritas": 0.0
+  },
+  {
+    "kata": "berbagai",
+    "skor_polaritas": 0.0
+  },
+  {
+    "kata": "warna",
+    "skor_polaritas": 0.0
+  },
+  {
+    "kata": "ukuran",
+    "skor_polaritas": 0.0
+  },
+  {
+    "kata": "sesuai",
+    "skor_polaritas": 0.1
+  },
+  {
+    "kata": "pilihan",
+    "skor_polaritas": 0.0
+  },
+  {
+    "kata": "namun",
+    "skor_polaritas": 0.0
+  },
+  {
+    "kata": "agak",
+    "skor_polaritas": -0.1
+  },
+  {
+    "kata": "produk",
+    "skor_polaritas": 0.0
+  },
+  {
+    "kata": "barang",
+    "skor_polaritas": 0.0
+  },
+  {
+    "kata": "luar biasa",
+    "skor_polaritas": 0.95
+  }
+]

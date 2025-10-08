@@ -1,0 +1,279 @@
+[
+  {
+    "review_text": "Saya sangat suka sepatu ini! Warnanya bagus, nyaman dipakai, dan harganya terjangkau. Namun,",
+    "polarity_score": 0.2423,
+    "sentiment_label": "positif",
+    "word_analysis": [
+      {
+        "kata": "saya",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "sangat",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "suka",
+        "skor": 0.9,
+        "ditemukan": true
+      },
+      {
+        "kata": "sepatu",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "ini",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "warnanya",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "bagus",
+        "skor": 0.85,
+        "ditemukan": true
+      },
+      {
+        "kata": "nyaman",
+        "skor": 0.8,
+        "ditemukan": true
+      },
+      {
+        "kata": "dipakai",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "dan",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "harganya",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "terjangkau",
+        "skor": 0.6,
+        "ditemukan": true
+      },
+      {
+        "kata": "namun",
+        "skor": 0.0,
+        "ditemukan": true
+      }
+    ],
+    "total_words": 13,
+    "words_found": 5,
+    "words_not_found": 8,
+    "total_score": 3.15,
+    "positive_words": [
+      "suka",
+      "bagus",
+      "nyaman",
+      "terjangkau"
+    ],
+    "negative_words": [],
+    "neutral_words": [
+      "namun"
+    ],
+    "positive_count": 4,
+    "negative_count": 0,
+    "neutral_count": 1,
+    "recognition_rate": 38.46,
+    "calculation_details": "Total kata: 13 | Kata ditemukan: 5 | Total skor: 3.1500 | Polaritas: 3.1500 / 13 = 0.2423",
+    "timestamp": "2025-10-08T21:21:33.799579"
+  },
+  {
+    "review_text": "Sepatu ini tersedia dalam berbagai warna dan ukuran yang sesuai dengan pilihan.",
+    "polarity_score": 0.0083,
+    "sentiment_label": "netral",
+    "word_analysis": [
+      {
+        "kata": "sepatu",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "ini",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "tersedia",
+        "skor": 0.0,
+        "ditemukan": true
+      },
+      {
+        "kata": "dalam",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "berbagai",
+        "skor": 0.0,
+        "ditemukan": true
+      },
+      {
+        "kata": "warna",
+        "skor": 0.0,
+        "ditemukan": true
+      },
+      {
+        "kata": "dan",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "ukuran",
+        "skor": 0.0,
+        "ditemukan": true
+      },
+      {
+        "kata": "yang",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "sesuai",
+        "skor": 0.1,
+        "ditemukan": true
+      },
+      {
+        "kata": "dengan",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "pilihan",
+        "skor": 0.0,
+        "ditemukan": true
+      }
+    ],
+    "total_words": 12,
+    "words_found": 6,
+    "words_not_found": 6,
+    "total_score": 0.1,
+    "positive_words": [
+      "sesuai"
+    ],
+    "negative_words": [],
+    "neutral_words": [
+      "tersedia",
+      "berbagai",
+      "warna",
+      "ukuran",
+      "pilihan"
+    ],
+    "positive_count": 1,
+    "negative_count": 0,
+    "neutral_count": 5,
+    "recognition_rate": 50.0,
+    "calculation_details": "Total kata: 12 | Kata ditemukan: 6 | Total skor: 0.1000 | Polaritas: 0.1000 / 12 = 0.0083",
+    "timestamp": "2025-10-08T21:23:44.289502"
+  },
+  {
+    "review_text": "Sepatu ini terasa tidak nyaman, ukurannya terlalu kecil dan bahan yang digunakan tidak berkualitas.",
+    "polarity_score": 0.0571,
+    "sentiment_label": "positif",
+    "word_analysis": [
+      {
+        "kata": "sepatu",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "ini",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "terasa",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "tidak",
+        "skor": -0.3,
+        "ditemukan": true
+      },
+      {
+        "kata": "nyaman",
+        "skor": 0.8,
+        "ditemukan": true
+      },
+      {
+        "kata": "ukurannya",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "terlalu",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "kecil",
+        "skor": -0.3,
+        "ditemukan": true
+      },
+      {
+        "kata": "dan",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "bahan",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "yang",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "digunakan",
+        "skor": 0,
+        "ditemukan": false
+      },
+      {
+        "kata": "tidak",
+        "skor": -0.3,
+        "ditemukan": true
+      },
+      {
+        "kata": "berkualitas",
+        "skor": 0.9,
+        "ditemukan": true
+      }
+    ],
+    "total_words": 14,
+    "words_found": 5,
+    "words_not_found": 9,
+    "total_score": 0.8,
+    "positive_words": [
+      "nyaman",
+      "berkualitas"
+    ],
+    "negative_words": [
+      "tidak",
+      "kecil",
+      "tidak"
+    ],
+    "neutral_words": [],
+    "positive_count": 2,
+    "negative_count": 3,
+    "neutral_count": 0,
+    "recognition_rate": 35.71,
+    "calculation_details": "Total kata: 14 | Kata ditemukan: 5 | Total skor: 0.8000 | Polaritas: 0.8000 / 14 = 0.0571",
+    "timestamp": "2025-10-08T21:23:44.290127"
+  }
+]
